@@ -29,4 +29,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const local = ["pitom", "beira"].join("");
   const domain = ["musica", "ufrj", "br"].join(".");
   document.querySelectorAll(".js-email").forEach(button => button.addEventListener("click", () => { window.location.href = `mailto:${local}@${domain}`; }));
+
+  // Botão flutuante "voltar ao topo" (global, em todas as páginas)
+  const toTop = document.createElement("button");
+  toTop.type = "button";
+  toTop.className = "ed-to-top";
+  toTop.setAttribute("aria-label", "Voltar ao topo");
+  toTop.innerHTML = "<span aria-hidden=\"true\">↑</span>";
+  document.body.appendChild(toTop);
+  const toggleToTop = () => toTop.classList.toggle("show", window.scrollY > 400);
+  window.addEventListener("scroll", toggleToTop, { passive: true });
+  toggleToTop();
+  toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 });

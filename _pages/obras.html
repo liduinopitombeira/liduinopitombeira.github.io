@@ -1,0 +1,25 @@
+---
+layout: default
+title: "Catálogo de Obras"
+permalink: /obras/
+author_profile: false
+---
+<main class="ed-page">
+  <header class="ed-page-head">
+    <p class="ed-kicker">Projetos Artísticos · Catálogo</p>
+    <h1>Catálogo de Obras</h1>
+    <p><strong id="obra-total">—</strong> composições (algumas com versões para diferentes formações) — orquestra, concertos, câmara, solo, voz, coro e eletroacústica. Navegue por ano ou por instrumento; uma mesma obra aparece sob cada formação que a inclui. Para obras e partituras, entre em contato com o compositor.</p>
+  </header>
+
+  <div class="ed-obra-bar">
+    <div class="ed-view-toggle" role="tablist">
+      <button role="tab" data-mode="ano" aria-selected="true">Por ano</button>
+      <button role="tab" data-mode="instrumento" aria-selected="false">Por instrumento</button>
+    </div>
+    <label class="ed-obra-searchbox">Pesquisar<input id="obra-search" type="search" placeholder="Título, instrumentação, opus…"></label>
+  </div>
+
+  <nav id="obra-index" class="ed-index-jump" aria-label="Atalhos do catálogo"></nav>
+  <p id="obra-count" class="ed-pub-count"></p>
+  <div id="obra-list" class="ed-pub-list"></div>
+</main>
