@@ -1,0 +1,20 @@
+window.PINTURAS = [
+{titulo:"Lasso",tecnica:"Acrílico sobre tela, 60 × 73 cm",imagem:"/images/pinturas/01-Lasso-acrilico-sobre-tela-60x73_adjsize.jpg"},
+{titulo:"Lambda",tecnica:"Acrílico sobre tela, 48 × 65 cm",imagem:"/images/pinturas/02-Lambda-acrilico-sobre-tela-48x65_adjsize.jpg"},
+{titulo:"Fuga I",tecnica:"Acrílico sobre tela, 60 × 73 cm",imagem:"/images/pinturas/03-Fuga-I-acrilico-sobre-tela-60x73_adjsize.jpg"},
+{titulo:"Fuga II",tecnica:"Acrílico sobre tela, 60 × 73 cm",imagem:"/images/pinturas/04-Fuga-II-acrilico-sobre-tela-60x73_adjsize.jpg"},
+{titulo:"Cicloide",tecnica:"Acrílico sobre tela, 50 × 70 cm",imagem:"/images/pinturas/05-Cicloideacrilico-sobre-tela-50x70_adjsize.jpg"},
+{titulo:"Titânico",tecnica:"Acrílico sobre tela, 50 × 70 cm",imagem:"/images/pinturas/06-Titanico-acrilico-sobre-tela-50x70_adjsize.jpg"},
+{titulo:"Galeão",tecnica:"Acrílico sobre tela, 50 × 70 cm",imagem:"/images/pinturas/07-Galeao-acrilico-sobre-tela-50x70_adjsize.jpg"},
+{titulo:"Noturno",tecnica:"Acrílico sobre tela, 50 × 70 cm",imagem:"/images/pinturas/08-Noturno-acrilico-sobre-tela-50x70_adjsize.jpg"},
+{titulo:"Conclusão",tecnica:"Acrílico sobre tela, 60 × 113 cm",imagem:"/images/pinturas/09-Conclusão-acrilico-sobre-tela-60x113_adjsize.jpg"},
+{titulo:"Retorno",tecnica:"Acrílico sobre tela, 60 × 113 cm",imagem:"/images/pinturas/10-Retorno-acrilico-sobre-tela-60x113_adjsize.jpg"},
+{titulo:"Poiesis",tecnica:"",imagem:"/images/pinturas/01-Poiesis.jpg"},
+{titulo:"Olhar celestial",tecnica:"",imagem:"/images/pinturas/02-Olhar-celestial.jpg"},
+{titulo:"Tato",tecnica:"",imagem:"/images/pinturas/03-Tato.jpg"},
+{titulo:"Paladar",tecnica:"",imagem:"/images/pinturas/04-Paladar.jpg"},
+{titulo:"Olfato",tecnica:"",imagem:"/images/pinturas/05-Olfato.jpg"},
+{titulo:"Pineal",tecnica:"",imagem:"/images/pinturas/06-Pineal.jpg"},
+{titulo:"O Terceiro Olho",tecnica:"",imagem:"/images/pinturas/07-O-Terceiro-Olho.jpg"},
+{titulo:"O Terceiro Ouvido",tecnica:"",imagem:"/images/pinturas/08-O-Terceiro-Ouvido.jpg"}
+];
