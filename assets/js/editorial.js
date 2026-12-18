@@ -13,13 +13,25 @@ document.addEventListener("DOMContentLoaded", () => {
   const list = document.getElementById("pub-list");
   const count = document.getElementById("pub-count");
   const normalize = text => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const publicationLinks = p => {
+    const links = [
+      [p.pdf, "Abrir PDF"],
+      [p.link, "Na revista"],
+      [p.doi, "Consultar DOI"],
+      [p.academia, "Academia.edu"]
+    ].filter(([url]) => url);
+    if (!links.length) return "";
+    return '<p class="ed-obra-links">' + links.map(([url, label]) =>
+      `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`
+    ).join(" ") + "</p>";
+  };
   const render = () => {
     if (!list) return;
     const query = normalize(search.value.trim());
     const selectedYear = year.value;
     const shown = publications.filter(p => (!selectedYear || String(p.ano) === selectedYear) && (!query || normalize(`${p.autores} ${p.titulo} ${p.periodico}`).includes(query)));
     count.textContent = `${shown.length} ${shown.length === 1 ? "publicação" : "publicações"}`;
-    list.innerHTML = shown.map(p => `<article><div class="ed-pub-year">${p.ano}</div><div><p class="ed-pub-authors">${p.autores}</p><h2>${p.titulo}</h2><p class="ed-pub-journal">${p.periodico}</p>${p.link ? `<p class="ed-obra-links"><a href="${p.link}" target="_blank" rel="noopener">academia.edu ↗</a></p>` : ""}</div></article>`).join("");
+    list.innerHTML = shown.map(p => `<article><div class="ed-pub-year">${p.ano}</div><div><p class="ed-pub-authors">${p.autores}</p><h2>${p.titulo}</h2><p class="ed-pub-journal">${p.periodico}</p>${publicationLinks(p)}</div></article>`).join("");
   };
   if (year) {
     [...new Set(publications.map(p => p.ano))].sort((a,b) => b-a).forEach(value => year.insertAdjacentHTML("beforeend", `<option>${value}</option>`));
